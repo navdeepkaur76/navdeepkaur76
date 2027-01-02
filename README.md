@@ -2,7 +2,7 @@
 
 BE Computer Science Engineering (AI/ML) student at Chandigarh University, building towards becoming an AI/ML engineer — practical-first, projects alongside theory.
 
-**Currently learning:** Python level-up, ML/DL foundations, and building real projects as I go (12-week plan from Jan 2027).
+**Currently learning:** Python level-up, ML/DL foundations, and building real projects as I go.
 
 **I work with:** Python · C · C++ · Java · DSA
 
